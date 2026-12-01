@@ -31,6 +31,13 @@ export const enSidebar = sidebar({
           children: "structure",
         },
         {
+          text: "AI Coding",
+          icon: "edit",
+          prefix: "ai-coding/",
+          collapsible: true,
+          children: "structure",
+        },
+        {
           text: "响应式",
           icon: "edit",
           prefix: "reactor/",
